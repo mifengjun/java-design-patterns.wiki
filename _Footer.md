@@ -1,0 +1,1 @@
+如果看过内容觉得还可以就点个 star ⭐ 吧 ヾ(≧▽≦*)o [https://github.com/lvgocc/java-design-patterns](https://github.com/lvgocc/java-design-patterns)
