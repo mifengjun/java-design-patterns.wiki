@@ -1,1 +1,1 @@
-[Star Dust](http://lvgo.org)
+[我的个人博客 Star Dust](http://lvgo.org)
