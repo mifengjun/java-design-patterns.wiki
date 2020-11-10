@@ -1,0 +1,1 @@
+https://github.com/lvgocc/java-design-patterns/wiki
