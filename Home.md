@@ -151,19 +151,6 @@
 - [ ] 11.解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。
 
 
-# 系列专题
-
-　　该设计模式专题将用以记录笔者技术生涯的一次沉淀过程，一共会分为 23 篇文章以及对应的源码内容，文中内容和源码均为自我理解学习沉淀分享，目的与各位一起学习，一起完成心中的梦想。
-
-　　笔者技术水平、理解能力均有限，如有读者发现有歧义甚至错误的地方，希望可以通过评论或私信或邮箱等等让我知道的途径提醒笔者改正。记得点个 star ⭐ 哦 ヾ(≧▽≦*)o [https://github.com/lvgocc/java-design-patterns](https://github.com/lvgocc/java-design-patterns)
-
-----
-<div align="center">
-    <b>亦或繁星、亦或尘埃。星尘✨，为了梦想，学习技术，不要抱怨、坚持下去💪。</b>
-    <p>关注<b style='color:blue'>星尘的一个朋友</b>获取源码、加群一起交流学习🤓。</p>
-    <img alt='星尘的一个朋友' src='https://i.loli.net/2020/10/22/7swJfMCPrThebVI.png'/>
-</div>
-
 
 # 参（jù）考（rén）文（jiān）献（bǎng）
 
