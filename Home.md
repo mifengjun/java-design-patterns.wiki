@@ -18,9 +18,8 @@
 "好的大哥，这就安排！"
 
 
-[1. 单例模式: 资源！要合理的分配使用！](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F:-%E8%B5%84%E6%BA%90%EF%BC%81%E8%A6%81%E5%90%88%E7%90%86%E7%9A%84%E5%88%86%E9%85%8D%E4%BD%BF%E7%94%A8%EF%BC%81)
-
-[2. 原型模式：啥？盗图、盗文章的人居然用的是一种设计模式！原型模式？](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%95%A5%EF%BC%9F%E7%9B%97%E5%9B%BE%E3%80%81%E7%9B%97%E6%96%87%E7%AB%A0%E7%9A%84%E4%BA%BA%E5%B1%85%E7%84%B6%E7%94%A8%E7%9A%84%E6%98%AF%E4%B8%80%E7%A7%8D%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%EF%BC%81%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F%EF%BC%9F)
+[`1. 单例模式: 资源！要合理的分配使用！`](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F:-%E8%B5%84%E6%BA%90%EF%BC%81%E8%A6%81%E5%90%88%E7%90%86%E7%9A%84%E5%88%86%E9%85%8D%E4%BD%BF%E7%94%A8%EF%BC%81)
+[`2. 原型模式：啥？盗图、盗文章的人居然用的是一种设计模式！原型模式？`](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%95%A5%EF%BC%9F%E7%9B%97%E5%9B%BE%E3%80%81%E7%9B%97%E6%96%87%E7%AB%A0%E7%9A%84%E4%BA%BA%E5%B1%85%E7%84%B6%E7%94%A8%E7%9A%84%E6%98%AF%E4%B8%80%E7%A7%8D%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%EF%BC%81%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F%EF%BC%9F)
 
 [3. 工厂模式：像工厂一样创建对象，让业务代码更专注！](https://github.com/lvgocc/java-design-patterns/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%83%8F%E5%B7%A5%E5%8E%82%E4%B8%80%E6%A0%B7%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1%EF%BC%8C%E8%AE%A9%E4%B8%9A%E5%8A%A1%E4%BB%A3%E7%A0%81%E6%9B%B4%E4%B8%93%E6%B3%A8%EF%BC%81)
 
