@@ -21,4 +21,4 @@
 
 [10. 外观模式：书生的家书是谁送的？书童到底是个什么角色？](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%B9%A6%E7%94%9F%E7%9A%84%E5%AE%B6%E4%B9%A6%E6%98%AF%E8%B0%81%E9%80%81%E7%9A%84%EF%BC%9F%E4%B9%A6%E7%AB%A5%E5%88%B0%E5%BA%95%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F)
 
-[我的个人博客 Star Dust](http://lvgo.org)
+<a href='http://lvgo.org' target='_blank'>我的个人博客 Star Dust</a>
