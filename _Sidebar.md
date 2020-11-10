@@ -1,4 +1,4 @@
-[1. 单例模式: 资源！要合理的分配使用！](https://github.com/lvgocc/java-design-patterns/tree/main/singleton)
+[1. 单例模式: 资源！要合理的分配使用！](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F:-%E8%B5%84%E6%BA%90%EF%BC%81%E8%A6%81%E5%90%88%E7%90%86%E7%9A%84%E5%88%86%E9%85%8D%E4%BD%BF%E7%94%A8%EF%BC%81)
 
 [2. 原型模式：啥？盗图、盗文章的人居然用的是一种设计模式！原型模式？](https://github.com/lvgocc/java-design-patterns/tree/main/prototype)
 
