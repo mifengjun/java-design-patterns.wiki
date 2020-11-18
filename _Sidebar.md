@@ -24,6 +24,7 @@
 
 [11. 享元模式：如果让你开发英雄联盟的兵线，你会怎么设计？](https://github.com/lvgocc/java-design-patterns/wiki/%E4%BA%AB%E5%85%83%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E8%AE%A9%E4%BD%A0%E5%BC%80%E5%8F%91%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E7%9A%84%E5%85%B5%E7%BA%BF%EF%BC%8C%E4%BD%A0%E4%BC%9A%E6%80%8E%E4%B9%88%E8%AE%BE%E8%AE%A1%EF%BC%9F)
 
+[12. 组合模式：使用组合模式做一个简单的推荐功能](https://github.com/lvgocc/java-design-patterns/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%BF%E7%94%A8%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%E5%81%9A%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E6%8E%A8%E8%8D%90%E5%8A%9F%E8%83%BD)
 ---
 
 <a href='http://lvgo.org' target='_blank'>我的个人博客 Star Dust</a>
