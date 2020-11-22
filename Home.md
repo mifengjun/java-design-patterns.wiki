@@ -136,13 +136,13 @@
 - [x] [3. 桥接（Bridge）模式：将抽象与实现分离，使它们可以独立变化。它是用组合关系代替继承关系来实现的，从而降低了抽象和实现这两个可变维度的耦合度。](https://github.com/lvgocc/java-design-patterns/wiki/%E6%A1%A5%E6%8E%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%99%E4%B8%AA%E4%B8%8D%E5%B8%B8%E7%94%A8%E7%9A%84%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E5%B1%85%E7%84%B6%E8%A2%AB%E6%88%91%E5%AD%A6%E7%9A%84%E6%9C%80%E9%80%8F%EF%BC%8C%E8%8D%89%E7%8E%87%E4%BA%86%EF%BC%81)
 - [x] [4. 装饰（Decorator）模式：动态地给对象增加一些职责，即增加其额外的功能。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A3%85%E9%A5%B0%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E7%8E%A9%E4%BA%86%E6%8A%8A%E5%9D%A6%E5%85%8B%E5%A4%A7%E6%88%98%E5%B1%85%E7%84%B6%E5%BD%BB%E5%BA%95%E6%90%9E%E6%87%82%E4%BA%86%E8%A3%85%E9%A5%B0%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%81)
 - [x] [5. 外观（Facade）模式：为多个复杂的子系统提供一个一致的接口，使这些子系统更加容易被访问。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%B9%A6%E7%94%9F%E7%9A%84%E5%AE%B6%E4%B9%A6%E6%98%AF%E8%B0%81%E9%80%81%E7%9A%84%EF%BC%9F%E4%B9%A6%E7%AB%A5%E5%88%B0%E5%BA%95%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F)
-- [x] [6. 享元（Flyweight）模式：运用共享技术来有效地支持大量细粒度对象的复用。](https://github.com/lvgocc/java-design-patterns/tree/main/flyweight)
-- [ ] 7.组合（Composite）模式：将对象组合成树状层次结构，使用户对单个对象和组合对象具有一致的访问性。
+- [x] [6. 享元（Flyweight）模式：运用共享技术来有效地支持大量细粒度对象的复用。](https://github.com/lvgocc/java-design-patterns/wiki/%E4%BA%AB%E5%85%83%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E8%AE%A9%E4%BD%A0%E5%BC%80%E5%8F%91%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E7%9A%84%E5%85%B5%E7%BA%BF%EF%BC%8C%E4%BD%A0%E4%BC%9A%E6%80%8E%E4%B9%88%E8%AE%BE%E8%AE%A1%EF%BC%9F)
+- [x] [7. 组合（Composite）模式：将对象组合成树状层次结构，使用户对单个对象和组合对象具有一致的访问性。](https://github.com/lvgocc/java-design-patterns/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%BF%E7%94%A8%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%E5%81%9A%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E6%8E%A8%E8%8D%90%E5%8A%9F%E8%83%BD)
 
 ## 🎭 行为型(11)
 
 - [ ] 1.模板方法（Template Method）模式：定义一个操作中的算法骨架，将算法的一些步骤延迟到子类中，使得子类在可以不改变该算法结构的情况下重定义该算法的某些特定步骤。
-- [ ] 2.策略（Strategy）模式：定义了一系列算法，并将每个算法封装起来，使它们可以相互替换，且算法的改变不会影响使用算法的客户。
+- [x] [2. 策略（Strategy）模式：定义了一系列算法，并将每个算法封装起来，使它们可以相互替换，且算法的改变不会影响使用算法的客户。](https://github.com/lvgocc/java-design-patterns/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AD%A6%E4%B9%A0JDK%E7%9A%84%E6%AF%94%E8%BE%83%E5%99%A8%E6%9E%B6%E6%9E%84%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E7%9A%84)
 - [ ] 3.命令（Command）模式：将一个请求封装为一个对象，使发出请求的责任和执行请求的责任分割开。
 - [ ] 4.职责链（Chain of Responsibility）模式：把请求从链中的一个对象传到下一个对象，直到请求被响应为止。通过这种方式去除对象之间的耦合。
 - [ ] 5.状态（State）模式：允许一个对象在其内部状态发生改变时改变其行为能力。
