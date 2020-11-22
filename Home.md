@@ -30,6 +30,7 @@
 - [`10. 外观模式：书生的家书是谁送的？书童到底是个什么角色？`](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%B9%A6%E7%94%9F%E7%9A%84%E5%AE%B6%E4%B9%A6%E6%98%AF%E8%B0%81%E9%80%81%E7%9A%84%EF%BC%9F%E4%B9%A6%E7%AB%A5%E5%88%B0%E5%BA%95%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F)
 - [`11. 享元模式：如果让你开发英雄联盟的兵线，你会怎么设计？`](https://github.com/lvgocc/java-design-patterns/wiki/%E4%BA%AB%E5%85%83%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E8%AE%A9%E4%BD%A0%E5%BC%80%E5%8F%91%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E7%9A%84%E5%85%B5%E7%BA%BF%EF%BC%8C%E4%BD%A0%E4%BC%9A%E6%80%8E%E4%B9%88%E8%AE%BE%E8%AE%A1%EF%BC%9F)
 - [`12. 组合模式：使用组合模式做一个简单的推荐功能`](https://github.com/lvgocc/java-design-patterns/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%BF%E7%94%A8%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%E5%81%9A%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E6%8E%A8%E8%8D%90%E5%8A%9F%E8%83%BD)
+- [`13. 策略模式：学习JDK的比较器架构是如何设计的`](https://github.com/lvgocc/java-design-patterns/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AD%A6%E4%B9%A0JDK%E7%9A%84%E6%AF%94%E8%BE%83%E5%99%A8%E6%9E%B6%E6%9E%84%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E7%9A%84)
 - 持续更新中，欢迎关注我的公众号，见文末
 
 每一篇都有对应的文章配合源码学习，文章以通俗为主，易懂为辅。学渣的心情学习学霸的知识，我不善搞深奥的东西，但喜欢将深奥的东西变成简单的东西，我深信复杂度守恒定律，我也相信讲出来的东西是为了让大家能听懂而不是自己秀知识储备而已。听懂掌声。
