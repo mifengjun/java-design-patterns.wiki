@@ -26,6 +26,8 @@
 
 [12. 组合模式：使用组合模式做一个简单的推荐功能](https://github.com/lvgocc/java-design-patterns/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%BF%E7%94%A8%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F%E5%81%9A%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E6%8E%A8%E8%8D%90%E5%8A%9F%E8%83%BD)
 
+[13. 策略模式：学习JDK的比较器架构是如何设计的](https://github.com/lvgocc/java-design-patterns/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AD%A6%E4%B9%A0JDK%E7%9A%84%E6%AF%94%E8%BE%83%E5%99%A8%E6%9E%B6%E6%9E%84%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E7%9A%84)
+
 ---
 
 <a href='http://lvgo.org' target='_blank'>我的个人博客 Star Dust</a>
