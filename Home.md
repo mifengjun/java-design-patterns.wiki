@@ -149,14 +149,14 @@
 
 - [ ] 1.模板方法（Template Method）模式：定义一个操作中的算法骨架，将算法的一些步骤延迟到子类中，使得子类在可以不改变该算法结构的情况下重定义该算法的某些特定步骤。
 - [x] [2. 策略（Strategy）模式：定义了一系列算法，并将每个算法封装起来，使它们可以相互替换，且算法的改变不会影响使用算法的客户。](https://github.com/lvgocc/java-design-patterns/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AD%A6%E4%B9%A0JDK%E7%9A%84%E6%AF%94%E8%BE%83%E5%99%A8%E6%9E%B6%E6%9E%84%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E7%9A%84)
-- [ ] 3.命令（Command）模式：将一个请求封装为一个对象，使发出请求的责任和执行请求的责任分割开。
-- [ ] 4.职责链（Chain of Responsibility）模式：把请求从链中的一个对象传到下一个对象，直到请求被响应为止。通过这种方式去除对象之间的耦合。
+- [x] [3. 命令（Command）模式：将一个请求封装为一个对象，使发出请求的责任和执行请求的责任分割开。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E6%8A%8A%E8%AF%B7%E6%B1%82%E5%8F%98%E6%88%90%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1%EF%BC%8C%E5%9C%A8%E4%B8%80%E4%BA%9B%E5%9C%BA%E6%99%AF%E6%9B%B4%E5%A5%BD%E7%94%A8%EF%BC%81)
+- [x] (4. 职责链（Chain of Responsibility）模式：把请求从链中的一个对象传到下一个对象，直到请求被响应为止。通过这种方式去除对象之间的耦合。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F%EF%BC%9A%E2%80%9C%E5%BC%A0%E4%B8%89%E4%B8%BA%E4%BA%86%E7%BA%AA%E5%BF%B5%E7%8E%8B%E4%BA%8C%E8%AF%B7%E5%81%87%E7%9A%84%E6%82%B2%E5%82%AC%E7%BB%8F%E5%8E%86%E6%83%B3%E5%87%BA%E6%9D%A5%E7%9A%84%E4%B8%80%E7%A7%8D%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E2%80%9D)
 - [ ] 5.状态（State）模式：允许一个对象在其内部状态发生改变时改变其行为能力。
-- [ ] 6.观察者（Observer）模式：多个对象间存在一对多关系，当一个对象发生改变时，把这种改变通知给其他多个对象，从而影响其他对象的行为。
+- [x] [6. 观察者（Observer）模式：多个对象间存在一对多关系，当一个对象发生改变时，把这种改变通知给其他多个对象，从而影响其他对象的行为。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%8E%9F%E6%9D%A5%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F%E6%98%AFJDK%E4%B8%8E%E7%94%9F%E4%BF%B1%E6%9D%A5%E7%9A%84)
 - [ ] 7.中介者（Mediator）模式：定义一个中介对象来简化原有对象之间的交互关系，降低系统中对象间的耦合度，使原有对象之间不必相互了解。
-- [ ] 8.迭代器（Iterator）模式：提供一种方法来顺序访问聚合对象中的一系列数据，而不暴露聚合对象的内部表示。
+- [x] [8. 迭代器（Iterator）模式：提供一种方法来顺序访问聚合对象中的一系列数据，而不暴露聚合对象的内部表示。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E7%9C%9F%E7%9A%84%E2%80%9C%E4%BC%9A%E2%80%9D%E9%81%8D%E5%8E%86list%E5%90%97%EF%BC%9F)
 - [ ] 9.访问者（Visitor）模式：在不改变集合元素的前提下，为一个集合中的每个元素提供多种访问方式，即每个元素有多个访问者对象访问。
-- [ ] 10.备忘录（Memento）模式：在不破坏封装性的前提下，获取并保存一个对象的内部状态，以便以后恢复它。
+- [x] [10. 备忘录（Memento）模式：在不破坏封装性的前提下，获取并保存一个对象的内部状态，以便以后恢复它。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%87%E5%BF%98%E5%BD%95%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%99%E6%AC%BE%E6%B8%B8%E6%88%8F%E4%BD%A0%E7%8E%A9%E8%BF%87%E5%90%97%EF%BC%9F%E6%98%AF%E4%B8%8D%E6%98%AF%E7%BB%8F%E5%B8%B8%E2%80%9D%E9%87%8D%E6%9D%A5%E2%80%9C%EF%BC%9F)
 - [ ] 11.解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。
 
 
