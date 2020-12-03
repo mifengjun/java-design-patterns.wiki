@@ -37,7 +37,10 @@
 - [`17. 备忘录模式：这款游戏你玩过吗？是不是经常”重来“？`](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%87%E5%BF%98%E5%BD%95%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%99%E6%AC%BE%E6%B8%B8%E6%88%8F%E4%BD%A0%E7%8E%A9%E8%BF%87%E5%90%97%EF%BC%9F%E6%98%AF%E4%B8%8D%E6%98%AF%E7%BB%8F%E5%B8%B8%E2%80%9D%E9%87%8D%E6%9D%A5%E2%80%9C%EF%BC%9F)
 - [`18. 迭代器模式：你真的“会”遍历list吗？`](https://github.com/lvgocc/java-design-patterns/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E7%9C%9F%E7%9A%84%E2%80%9C%E4%BC%9A%E2%80%9D%E9%81%8D%E5%8E%86list%E5%90%97%EF%BC%9F)
 - [`19. 命令模式：如果把请求变成一个对象，在一些场景更好用！`](https://github.com/lvgocc/java-design-patterns/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E6%8A%8A%E8%AF%B7%E6%B1%82%E5%8F%98%E6%88%90%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1%EF%BC%8C%E5%9C%A8%E4%B8%80%E4%BA%9B%E5%9C%BA%E6%99%AF%E6%9B%B4%E5%A5%BD%E7%94%A8%EF%BC%81)
-- 持续更新中，欢迎关注我的公众号，见文末
+- [`20. 状态模式：从工作状态，再到订单状态一点点深入学习状态模式`](https://github.com/lvgocc/java-design-patterns/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%BD%9C%E7%8A%B6%E6%80%81%EF%BC%8C%E5%86%8D%E5%88%B0%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E4%B8%80%E7%82%B9%E7%82%B9%E6%B7%B1%E5%85%A5%E5%AD%A6%E4%B9%A0%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F)
+- [`21. 中介者模式：还记得你到单位入职的第一天吗？你有没有遇到文中‘王二’的事呢？`](https://github.com/lvgocc/java-design-patterns/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%98%E8%AE%B0%E5%BE%97%E4%BD%A0%E5%88%B0%E5%8D%95%E4%BD%8D%E5%85%A5%E8%81%8C%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%90%97%EF%BC%9F%E4%BD%A0%E6%9C%89%E6%B2%A1%E6%9C%89%E9%81%87%E5%88%B0%E6%96%87%E4%B8%AD%E2%80%98%E7%8E%8B%E4%BA%8C%E2%80%99%E7%9A%84%E4%BA%8B%E5%91%A2%EF%BC%9F)
+- [`22. 访问者模式：是“凡尔赛”让我“认清”了访问者模式！`](https://github.com/lvgocc/java-design-patterns/wiki/%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E6%98%AF%E2%80%9C%E5%87%A1%E5%B0%94%E8%B5%9B%E2%80%9D%E8%AE%A9%E6%88%91%E2%80%9C%E8%AE%A4%E6%B8%85%E2%80%9D%E4%BA%86%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%81)
+- [`23. 解释器模式：你能看懂TA的“眼色”吗？`](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%A3%E9%87%8A%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E8%83%BD%E7%9C%8B%E6%87%82TA%E7%9A%84%E2%80%9C%E7%9C%BC%E8%89%B2%E2%80%9D%E5%90%97%EF%BC%9F)
 
 每一篇都有对应的文章配合源码学习，文章以通俗为主，易懂为辅。学渣的心情学习学霸的知识，我不善搞深奥的东西，但喜欢将深奥的东西变成简单的东西，我深信复杂度守恒定律，我也相信讲出来的东西是为了让大家能听懂而不是自己秀知识储备而已。听懂掌声。
 
@@ -124,8 +127,6 @@
 ------
 
 
-**以下分类中可点击的模式为已完成部分，其他未完成部分正在努力“生产”**
-
 ## 🏗 创建型(5)
 
 - [x] [1. 单例（Singleton）模式: 某个类只能生成一个实例，该类提供了一个全局访问点供外部获取该实例，其拓展是有限多例模式。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F:-%E8%B5%84%E6%BA%90%EF%BC%81%E8%A6%81%E5%90%88%E7%90%86%E7%9A%84%E5%88%86%E9%85%8D%E4%BD%BF%E7%94%A8%EF%BC%81)
@@ -151,13 +152,13 @@
 - [x] [2. 策略（Strategy）模式：定义了一系列算法，并将每个算法封装起来，使它们可以相互替换，且算法的改变不会影响使用算法的客户。](https://github.com/lvgocc/java-design-patterns/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%AD%A6%E4%B9%A0JDK%E7%9A%84%E6%AF%94%E8%BE%83%E5%99%A8%E6%9E%B6%E6%9E%84%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E7%9A%84)
 - [x] [3. 命令（Command）模式：将一个请求封装为一个对象，使发出请求的责任和执行请求的责任分割开。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E6%8A%8A%E8%AF%B7%E6%B1%82%E5%8F%98%E6%88%90%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1%EF%BC%8C%E5%9C%A8%E4%B8%80%E4%BA%9B%E5%9C%BA%E6%99%AF%E6%9B%B4%E5%A5%BD%E7%94%A8%EF%BC%81)
 - [x] [4. 职责链（Chain of Responsibility）模式：把请求从链中的一个对象传到下一个对象，直到请求被响应为止。通过这种方式去除对象之间的耦合。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F%EF%BC%9A%E2%80%9C%E5%BC%A0%E4%B8%89%E4%B8%BA%E4%BA%86%E7%BA%AA%E5%BF%B5%E7%8E%8B%E4%BA%8C%E8%AF%B7%E5%81%87%E7%9A%84%E6%82%B2%E5%82%AC%E7%BB%8F%E5%8E%86%E6%83%B3%E5%87%BA%E6%9D%A5%E7%9A%84%E4%B8%80%E7%A7%8D%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F%E2%80%9D)
-- [ ] 5.状态（State）模式：允许一个对象在其内部状态发生改变时改变其行为能力。
+- [x] [5. 状态（State）模式：允许一个对象在其内部状态发生改变时改变其行为能力。](https://github.com/lvgocc/java-design-patterns/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%BD%9C%E7%8A%B6%E6%80%81%EF%BC%8C%E5%86%8D%E5%88%B0%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E4%B8%80%E7%82%B9%E7%82%B9%E6%B7%B1%E5%85%A5%E5%AD%A6%E4%B9%A0%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F)
 - [x] [6. 观察者（Observer）模式：多个对象间存在一对多关系，当一个对象发生改变时，把这种改变通知给其他多个对象，从而影响其他对象的行为。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%8E%9F%E6%9D%A5%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F%E6%98%AFJDK%E4%B8%8E%E7%94%9F%E4%BF%B1%E6%9D%A5%E7%9A%84)
-- [ ] 7.中介者（Mediator）模式：定义一个中介对象来简化原有对象之间的交互关系，降低系统中对象间的耦合度，使原有对象之间不必相互了解。
+- [x] [7. 中介者（Mediator）模式：定义一个中介对象来简化原有对象之间的交互关系，降低系统中对象间的耦合度，使原有对象之间不必相互了解。](https://github.com/lvgocc/java-design-patterns/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%98%E8%AE%B0%E5%BE%97%E4%BD%A0%E5%88%B0%E5%8D%95%E4%BD%8D%E5%85%A5%E8%81%8C%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%90%97%EF%BC%9F%E4%BD%A0%E6%9C%89%E6%B2%A1%E6%9C%89%E9%81%87%E5%88%B0%E6%96%87%E4%B8%AD%E2%80%98%E7%8E%8B%E4%BA%8C%E2%80%99%E7%9A%84%E4%BA%8B%E5%91%A2%EF%BC%9F)
 - [x] [8. 迭代器（Iterator）模式：提供一种方法来顺序访问聚合对象中的一系列数据，而不暴露聚合对象的内部表示。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E7%9C%9F%E7%9A%84%E2%80%9C%E4%BC%9A%E2%80%9D%E9%81%8D%E5%8E%86list%E5%90%97%EF%BC%9F)
-- [ ] 9.访问者（Visitor）模式：在不改变集合元素的前提下，为一个集合中的每个元素提供多种访问方式，即每个元素有多个访问者对象访问。
+- [x] [9. 访问者（Visitor）模式：在不改变集合元素的前提下，为一个集合中的每个元素提供多种访问方式，即每个元素有多个访问者对象访问。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E6%98%AF%E2%80%9C%E5%87%A1%E5%B0%94%E8%B5%9B%E2%80%9D%E8%AE%A9%E6%88%91%E2%80%9C%E8%AE%A4%E6%B8%85%E2%80%9D%E4%BA%86%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%81)
 - [x] [10. 备忘录（Memento）模式：在不破坏封装性的前提下，获取并保存一个对象的内部状态，以便以后恢复它。](https://github.com/lvgocc/java-design-patterns/wiki/%E5%A4%87%E5%BF%98%E5%BD%95%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%99%E6%AC%BE%E6%B8%B8%E6%88%8F%E4%BD%A0%E7%8E%A9%E8%BF%87%E5%90%97%EF%BC%9F%E6%98%AF%E4%B8%8D%E6%98%AF%E7%BB%8F%E5%B8%B8%E2%80%9D%E9%87%8D%E6%9D%A5%E2%80%9C%EF%BC%9F)
-- [ ] 11.解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。
+- [x] [11. 解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%A3%E9%87%8A%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E8%83%BD%E7%9C%8B%E6%87%82TA%E7%9A%84%E2%80%9C%E7%9C%BC%E8%89%B2%E2%80%9D%E5%90%97%EF%BC%9F)
 
 
 
