@@ -40,6 +40,13 @@
 
 [19. 命令模式：如果把请求变成一个对象，在一些场景更好用！](https://github.com/lvgocc/java-design-patterns/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F%EF%BC%9A%E5%A6%82%E6%9E%9C%E6%8A%8A%E8%AF%B7%E6%B1%82%E5%8F%98%E6%88%90%E4%B8%80%E4%B8%AA%E5%AF%B9%E8%B1%A1%EF%BC%8C%E5%9C%A8%E4%B8%80%E4%BA%9B%E5%9C%BA%E6%99%AF%E6%9B%B4%E5%A5%BD%E7%94%A8%EF%BC%81)
 
+[20. 状态模式：从工作状态，再到订单状态一点点深入学习状态模式](https://github.com/lvgocc/java-design-patterns/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%BD%9C%E7%8A%B6%E6%80%81%EF%BC%8C%E5%86%8D%E5%88%B0%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E4%B8%80%E7%82%B9%E7%82%B9%E6%B7%B1%E5%85%A5%E5%AD%A6%E4%B9%A0%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F)
+
+[21. 中介者（Mediator）模式：定义一个中介对象来简化原有对象之间的交互关系，降低系统中对象间的耦合度，使原有对象之间不必相互了解。](https://github.com/lvgocc/java-design-patterns/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%BF%98%E8%AE%B0%E5%BE%97%E4%BD%A0%E5%88%B0%E5%8D%95%E4%BD%8D%E5%85%A5%E8%81%8C%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%90%97%EF%BC%9F%E4%BD%A0%E6%9C%89%E6%B2%A1%E6%9C%89%E9%81%87%E5%88%B0%E6%96%87%E4%B8%AD%E2%80%98%E7%8E%8B%E4%BA%8C%E2%80%99%E7%9A%84%E4%BA%8B%E5%91%A2%EF%BC%9F)
+
+[22. 访问者模式：是“凡尔赛”让我“认清”了访问者模式！](https://github.com/lvgocc/java-design-patterns/wiki/%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E6%98%AF%E2%80%9C%E5%87%A1%E5%B0%94%E8%B5%9B%E2%80%9D%E8%AE%A9%E6%88%91%E2%80%9C%E8%AE%A4%E6%B8%85%E2%80%9D%E4%BA%86%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%81)
+
+[23. 解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%A3%E9%87%8A%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E8%83%BD%E7%9C%8B%E6%87%82TA%E7%9A%84%E2%80%9C%E7%9C%BC%E8%89%B2%E2%80%9D%E5%90%97%EF%BC%9F)
 ---
 
 <a href='http://lvgo.org' target='_blank'>我的个人博客 Star Dust</a>
