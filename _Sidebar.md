@@ -47,6 +47,7 @@
 [22. 访问者模式：是“凡尔赛”让我“认清”了访问者模式！](https://github.com/lvgocc/java-design-patterns/wiki/%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%9A%E6%98%AF%E2%80%9C%E5%87%A1%E5%B0%94%E8%B5%9B%E2%80%9D%E8%AE%A9%E6%88%91%E2%80%9C%E8%AE%A4%E6%B8%85%E2%80%9D%E4%BA%86%E8%AE%BF%E9%97%AE%E8%80%85%E6%A8%A1%E5%BC%8F%EF%BC%81)
 
 [23. 解释器（Interpreter）模式：提供如何定义语言的文法，以及对语言句子的解释方法，即解释器。](https://github.com/lvgocc/java-design-patterns/wiki/%E8%A7%A3%E9%87%8A%E5%99%A8%E6%A8%A1%E5%BC%8F%EF%BC%9A%E4%BD%A0%E8%83%BD%E7%9C%8B%E6%87%82TA%E7%9A%84%E2%80%9C%E7%9C%BC%E8%89%B2%E2%80%9D%E5%90%97%EF%BC%9F)
+
 ---
 
-<a href='http://lvgo.org' target='_blank'>我的个人博客 Star Dust</a>
+<a href='http://lvgo.org' target='_blank'>个人博客 Star Dust</a>
